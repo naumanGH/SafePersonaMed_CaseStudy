@@ -1,0 +1,5 @@
+{
+  "name": "Drug Interaction Analyzer",
+  "description": "A visual analytics dashboard for drug-drug interaction (DDI) prediction models, featuring performance metrics, safety alerts, and interactive network visualizations.",
+  "requestFramePermissions": []
+}
